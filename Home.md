@@ -1,4 +1,4 @@
-# simple-text-generator
+# Introduction
 
 Welcome to the wiki!  Make sure to see the project's [README.md](https://github.com/thtroyer/simple-text-generator/blob/master/README.md) for a proper introduction and other general information.
 
